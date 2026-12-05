@@ -1,0 +1,21 @@
+{
+  "desc": {
+    "n": 1670,
+    "n_mix": 717,
+    "n_mix_multi_age": 666,
+    "frac_rows_in_multi_age": 0.9694610778443113,
+    "n_exact_dup_rows": 52,
+    "fc_mean": 37.61739321355509,
+    "fc_sd": 12.979861204521844,
+    "fc_min": 4.3,
+    "fc_max": 76.3
+  },
+  "pair": {
+    "best": "RF",
+    "second": "XGB",
+    "mean_diff": -0.11049727123236051,
+    "wilcoxon_p": 0.7594325529338448,
+    "n_pairs": 50
+  },
+  "runtime_s": 7708.307815074921
+}

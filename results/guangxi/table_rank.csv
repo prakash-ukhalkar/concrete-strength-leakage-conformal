@@ -1,0 +1,7 @@
+model,grouped,random
+Abrams-OLS,6.0,6.0
+HGB,3.0,2.0
+MLP,4.0,4.0
+RF,1.0,3.0
+Ridge,5.0,5.0
+XGB,2.0,1.0

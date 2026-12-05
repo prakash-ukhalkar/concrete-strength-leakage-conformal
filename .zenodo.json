@@ -4,7 +4,8 @@
   "description": "<p>Replication package for a study of how mixture-level data leakage affects machine-learning prediction of concrete compressive strength. It compares random vs mixture-grouped cross-validation for six models (Abrams-law baseline to gradient-boosted trees). It also measures the coverage of conformal prediction intervals (split, normalised, CQR) on unseen mixtures under mixture-disjoint vs random calibration, and includes a near-duplicate mixture-family sensitivity analysis. Two public CC BY 4.0 datasets are used: the UCI Concrete Compressive Strength laboratory dataset and the Guangxi production ledger (Mendeley Data). One script reproduces every table and figure.</p>",
   "creators": [
     {
-      "name": "Ukhalkar, Prakash"
+      "name": "Ukhalkar, Prakash",
+      "orcid": "0000-0002-0452-6574"
     }
   ],
   "license": "MIT",

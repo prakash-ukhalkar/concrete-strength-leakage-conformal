@@ -1,4 +1,14 @@
-# Mixture-level leakage and conformal interval validity for concrete strength prediction
+# Concrete Strength: Leakage-Aware Validation and Conformal Intervals
+
+[![Author](https://img.shields.io/badge/Author-Prakash%20Ukhalkar-blue?style=flat-square&logo=github)](https://github.com/prakash-ukhalkar)
+[![Python Version](https://img.shields.io/badge/Python-3.13-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![Method](https://img.shields.io/badge/Method-Grouped%20CV%20%7C%20Conformal%20Prediction%20%7C%20XGBoost-brightgreen?style=flat-square)](#experiments)
+[![License](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](LICENSE)
+[![Data](https://img.shields.io/badge/Data-UCI%20%7C%20Mendeley%20%28CC%20BY%204.0%29-orange?style=flat-square)](data/README.md)
+
+**Mixture-level leakage inflates accuracy and voids the coverage of conformal strength intervals for unseen concrete mixtures**
+
+> **Reproduction:** `python scripts/download_data.py` then `python src/pipeline.py uci guangxi` reproduces every table and figure. See **[Reproducing the results](#reproducing-the-results)**.
 
 This repository holds the code and results for a reproducible study of how *mixture-level data leakage* affects machine-learning predictions of concrete compressive strength. It covers both:
 
@@ -64,10 +74,24 @@ Figures come from `results/*/table_*.csv`; RMSE is in MPa.
 
 See [data/README.md](data/README.md). Both datasets are CC BY 4.0; please cite their creators.
 
-## Citation
+## How to cite
 
-If you use this code, please cite this repository. Citation details will be added on publication.
+> Ukhalkar, P. (2026). *Concrete strength: leakage-aware validation and conformal intervals: Replication package* (v1.0.0) [Software]. GitHub. https://github.com/prakash-ukhalkar/concrete-strength-leakage-conformal
 
-## License
+Archived replication package (Zenodo DOI): *to be added on release*  
+Source code: https://github.com/prakash-ukhalkar/concrete-strength-leakage-conformal
 
-Code: see [LICENSE](LICENSE). Datasets keep their original licences.
+When you use the data, please also cite the dataset creators:
+
+- Yeh, I.-C. (2007). *Concrete Compressive Strength* [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5PK67
+- Lu, K., Qiu, M. (2024). *Dataset of compressive strength and slump of normal concrete* (V1) [Dataset]. Mendeley Data. https://doi.org/10.17632/zrsbhndz9f.1
+
+## Licence
+
+Code: MIT, see [`LICENSE`](LICENSE). Input data keep their original licences (CC BY 4.0, see [data/README.md](data/README.md)).
+
+---
+
+<p align="center">
+  Maintained by <a href="https://github.com/prakash-ukhalkar">Prakash Ukhalkar</a> · Issues and suggestions are welcome via <a href="https://github.com/prakash-ukhalkar/concrete-strength-leakage-conformal/issues">GitHub Issues</a>
+</p>

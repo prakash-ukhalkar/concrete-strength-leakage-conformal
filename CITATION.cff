@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Concrete strength: leakage-aware validation and conformal intervals: Replication package"
+type: software
+authors:
+  - family-names: Ukhalkar
+    given-names: Prakash
+    orcid: "https://orcid.org/0000-0002-0452-6574"
+version: v1.0.0
+date-released: 2026-12-05
+doi: 10.5281/zenodo.24869364
+license: MIT
+repository-code: "https://github.com/prakash-ukhalkar/concrete-strength-leakage-conformal"
+keywords:
+  - concrete
+  - compressive strength
+  - conformal prediction
+  - data leakage
+  - machine learning
+  - uncertainty quantification
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24869363
+    description: "Concept DOI (all versions)"
+  - type: doi
+    value: 10.5281/zenodo.24869364
+    description: "Version DOI (v1.0.0)"

@@ -4,6 +4,7 @@
 [![Python Version](https://img.shields.io/badge/Python-3.13-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![Method](https://img.shields.io/badge/Method-Grouped%20CV%20%7C%20Conformal%20Prediction%20%7C%20XGBoost-brightgreen?style=flat-square)](#experiments)
 [![License](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](LICENSE)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24869364.svg)](https://doi.org/10.5281/zenodo.24869364)
 [![Data](https://img.shields.io/badge/Data-UCI%20%7C%20Mendeley%20%28CC%20BY%204.0%29-orange?style=flat-square)](data/README.md)
 
 **Mixture-level leakage inflates accuracy and voids the coverage of conformal strength intervals for unseen concrete mixtures**
@@ -76,9 +77,9 @@ See [data/README.md](data/README.md). Both datasets are CC BY 4.0; please cite t
 
 ## How to cite
 
-> Ukhalkar, P. (2026). *Concrete strength: leakage-aware validation and conformal intervals: Replication package* (v1.0.0) [Software]. GitHub. https://github.com/prakash-ukhalkar/concrete-strength-leakage-conformal
+> Ukhalkar, P. (2026). *Concrete strength: leakage-aware validation and conformal intervals: Replication package* (v1.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.24869364
 
-Archived replication package (Zenodo DOI): *to be added on release*  
+Archived replication package (all versions): https://doi.org/10.5281/zenodo.24869363  
 Source code: https://github.com/prakash-ukhalkar/concrete-strength-leakage-conformal
 
 When you use the data, please also cite the dataset creators:
